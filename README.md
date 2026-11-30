@@ -32,13 +32,13 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
-
+![alt text](<Screenshot 2026-11-30 111150.png>)
 
 ## SERVER SIDE PROCESSING:
 
 
 ## HOMEPAGE:
-
+![alt text](<Screenshot 2026-11-30 110653.png>)
 
 ## RESULT:
 The program for performing server side processing is completed successfully.
