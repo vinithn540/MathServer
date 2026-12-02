@@ -35,7 +35,7 @@ Publish the website in the given URL.
 ![alt text](<Screenshot 2026-11-30 111150.png>)
 
 ## SERVER SIDE PROCESSING:
-
+![alt text](<Screenshot 2026-12-02 085813.png>)
 
 ## HOMEPAGE:
 ![alt text](<Screenshot 2026-11-30 110653.png>)
